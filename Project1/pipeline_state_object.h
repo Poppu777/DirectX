@@ -19,7 +19,7 @@ public:
 	* @param	shader				シェーダクラスのインスタンス
 	* @param	rootSingnature		ルートシグネチャクラスのインスタンス
 	*/
-	[[nodiscard]] bool create(const DirectX& directx, const shader& shader, const root_signature& rootsignature) noexcept;
+	[[nodiscard]] bool create(const DirectX& directx, const Shader& shader, const root_signature& rootsignature) noexcept;
 
 	/*
 	* @brief	パイプラインステートを取得する
