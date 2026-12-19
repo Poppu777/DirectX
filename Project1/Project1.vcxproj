@@ -125,10 +125,12 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="comand_queue.cpp" />
     <ClCompile Include="command_allocator.cpp" />
     <ClCompile Include="command_list.cpp" />
     <ClCompile Include="descriptor_heap.cpp" />
     <ClCompile Include="DirectX.cpp" />
+    <ClCompile Include="DXGI.cpp" />
     <ClCompile Include="fence.cpp" />
     <ClCompile Include="index_buffer.cpp" />
     <ClCompile Include="main.cpp" />
@@ -136,19 +138,23 @@
     <ClCompile Include="render_target.cpp" />
     <ClCompile Include="root_signature.cpp" />
     <ClCompile Include="shader.cpp" />
+    <ClCompile Include="swap_chain.cpp" />
     <ClCompile Include="vertex_buffer.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="comand_queue.h" />
     <ClInclude Include="command_allocator.h" />
     <ClInclude Include="command_list.h" />
     <ClInclude Include="descriptor_heap.h" />
     <ClInclude Include="DirectX.h" />
+    <ClInclude Include="DXGI.h" />
     <ClInclude Include="fence.h" />
     <ClInclude Include="index_buffer.h" />
     <ClInclude Include="pipeline_state_object.h" />
     <ClInclude Include="render_target.h" />
     <ClInclude Include="root_signature.h" />
     <ClInclude Include="shader.h" />
+    <ClInclude Include="swap_chain.h" />
     <ClInclude Include="vertex_buffer.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />

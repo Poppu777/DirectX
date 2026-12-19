@@ -78,9 +78,9 @@ PipelineStateObject::~PipelineStateObject() {
 	return true;
 }
 
-[[nodiscard]] ID3D12PipelineState* PiplineStateObject::get() const noexcept {
+[[nodiscard]] ID3D12PipelineState* PipelineStateObject::get() const noexcept {
 	if (!pipelineState_) {
 		assert(false && "パイプラインステートが未作成です");
 	}
-	return pipelinStete_;
+	return pipelineState_;
 }
