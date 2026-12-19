@@ -6,8 +6,7 @@
 #include"root_signature.h"
 
 // パイプラインステートオブジェクトクラス
-class PipelineStateObject
-{
+class PipelineStateObject final{
 public:
 	PipelineStateObject() = default;
 
@@ -28,6 +27,6 @@ public:
 	[[nodiscard]] ID3D12PipelineState* get() const noexcept;
 
 private:
-	ID3D12PipelineState* pipelinelineState_ = {};	///< パイプラインステート
+	ID3D12PipelineState* pipelineState_ = {};	///< パイプラインステート
 };
 
